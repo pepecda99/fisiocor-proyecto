@@ -18,14 +18,21 @@ const app = express();
 // Middleware para parsear JSON
 app.use(express.json());
 //Middleware para manejar las CORS
-app.use (cors());
+app.use(cors({
+  origin: [
+    'http://www.iestrassierra.net',
+    'https://www.iestrassierra.net',
+    'http://iestrassierra.net'
+  ],
+  credentials: true
+}));
 
 // ruta de autenticacion
-app.use('/uploads', express.static('uploads'));
-app.use('/users', routesUsers);
-app.use('/sessions',routesSession);
-app.use('/reports', routesReport);
-app.use(routesAuth);
+app.use('/api/uploads', express.static('uploads'));
+app.use('/api/users', routesUsers);
+app.use('/api/sessions', routesSession);
+app.use('/api/reports', routesReport);
+app.use('/api', routesAuth);
 
 app.get('/debug-users', (req, res) => res.send("La ruta debug funciona"));
 // Manejar rutas no encontradas (404)
