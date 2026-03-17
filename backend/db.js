@@ -4,13 +4,15 @@ import { DB_DATABASE, DB_HOST, DB_PASSWORD, DB_USER } from './config.js';
 
 // Configuramos un pool de conexiones con MySQL
 export const pool = mysql.createPool({
-    host: DB_HOST,  // Dirección del servidor MySQL (usualmente 'localhost' si está en tu máquina local)
-    user: DB_USER,       // Nombre de usuario para conectarse a la base de datos
-    password: DB_PASSWORD,       // Contraseña del usuario (debe ser configurada si tienes una contraseña definida)
-    database: DB_DATABASE, // Nombre de la base de datos a la que deseas conectarte
-    waitForConnections: true,    // Espera conexiones si todas están ocupadas
-    connectionLimit: 10,         // Número máximo de conexiones simultáneas en el pool
-    queueLimit: 0                // Límite para la cola de solicitudes (0 significa ilimitado)
+    host: DB_HOST,
+    user: DB_USER,
+    password: DB_PASSWORD,
+    database: DB_DATABASE,
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0,
+    enableKeepAlive: true,
+    keepAliveInitialDelay: 0
 });
 
 // Verificamos si la conexión al pool de MySQL es exitosa
