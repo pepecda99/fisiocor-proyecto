@@ -1,0 +1,403 @@
+{
+  "nav": {
+    "inicio": "Home",
+    "sobre_nosotros": "About Us",
+    "tratamientos": "Treatments",
+    "area_privada": "Private Area",
+    "consultar_perfil": "View Profile",
+    "cerrar_sesion": "Logout",
+    "extra": "Extra",
+    "help": "Help",
+    "about_author": "About the author..."
+  },
+  "tutorial": {
+    "title": "FisioCor User Guide",
+    "video_error": "Your browser does not support the video format.",
+    "btn_back": "Back to Home"
+  },
+  "body": {
+    "carousel": {
+      "welcome": "Welcome to FisioCor",
+      "subtitle": "Your trusted physiotherapy clinic",
+      "btn_private": "Private Area"
+    },
+    "about": {
+      "title": "Who we are",
+      "text": "FisioCor is a physiotherapy clinic that seeks to prioritize your well-being, incorporating the latest technology. We are a young group that cares for your health and that of your loved ones'."
+    },
+    "define": "What defines us?",
+    "features": {
+      "tech_title": "Latest Technology",
+      "tech_desc": "We have the best cutting-edge machinery in the sector",
+      "pro_title": "Professionalism",
+      "pro_desc": "Highly qualified staff in continuous training to take care of you",
+      "eff_title": "Efficiency",
+      "eff_desc": "Fast appointments and effective treatments",
+      "trust_title": "Trust",
+      "trust_desc": "We want to take care of your health because you matter to us"
+    },
+    "appointment": {
+      "text_1": "BOOK YOUR APPOINTMENT",
+      "text_2": "FROM OUR PRIVATE AREA",
+      "btn_enter": "LOGIN"
+    },
+    "treatments": {
+      "title": "Discover our treatments:"
+    }
+  },
+  "treatments": {
+    "btn_appointment": "BOOK NOW",
+    "manual": "Manual Therapy",
+    "exercise": "Therapeutic Exercise",
+    "electro_puncture": "Electropuncture",
+    "magneto": "Magnetotherapy",
+    "electro_therapy": "Electrotherapy"
+  },
+  "footer": {
+    "navigation_title": "Navigation",
+    "follow_us": "Follow Us",
+    "address": "1 Example St, Suite 2, 14011, Córdoba",
+    "rights": "All Rights Reserved"
+  },
+  "auth": {
+    "login_title": "Login",
+    "register_title": "Create Account",
+    "username": "Username",
+    "password": "Password",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email Address",
+    "username_placeholder": "Enter username",
+    "password_placeholder": "********",
+    "repeat_pass": "Repeat password",
+    "terms": "I have read and accept the terms and conditions",
+    "already_account": "Already have an account? Sign in",
+    "btn_login": "Login",
+    "btn_loading": "Loading...",
+    "back": "Back",
+    "create_account": "Sign up",
+    "placeholders": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "email@example.com",
+      "pass_min": "Min. 6 characters",
+      "confirm": "Confirm password"
+    },
+    "errors": {
+      "user_required": "Please enter your username",
+      "user_min": "Username must be at least 3 characters",
+      "pass_required": "Password is required",
+      "server_error": "Invalid credentials",
+      "name_req": "First name is required",
+      "lastname_req": "Last name is required",
+      "email_req": "Email is required",
+      "email_inv": "Invalid email",
+      "user_req": "Username is required",
+      "min_3": "Minimum 3 characters",
+      "min_6": "Minimum 6 characters",
+      "pass_complex": "Must have min. 8 characters, one uppercase, one number and one symbol (@$!%*?&)",
+      "pass_match": "Passwords do not match",
+      "pass_repeat": "Please repeat the password",
+      "terms_req": "You must accept the terms and conditions",
+      "reg_error": "Error during registration"
+    },
+    "messages": {
+      "welcome": "Welcome back, {name}!",
+      "reg_success": "Registration complete! Please verify your email."
+    }
+  },
+  "superAdmin": {
+    "user_list": "User Management",
+    "table": {
+      "profile": "Profile",
+      "id": "ID",
+      "name": "First Name",
+      "lastname": "Last Name",
+      "username": "Username",
+      "email": "E-mail",
+      "role": "Role",
+      "operations": "Operations"
+    },
+    "roles": {
+      "admin": "administrator",
+      "physio": "physiotherapist",
+      "superAdmin": "super-administrator",
+      "patient": "patient"
+    },
+    "tooltips": {
+      "view": "View profile",
+      "edit": "Edit user",
+      "delete": "Delete user"
+    },
+    "dialogs": {
+      "delete_title": "Warning",
+      "delete_msg": "Are you sure you want to delete this user? This action cannot be undone.",
+      "confirm": "Confirm deletion",
+      "cancel": "Cancel"
+    },
+    "messages": {
+      "delete_success": "User deleted successfully",
+      "delete_error": "An error occurred while deleting the user",
+      "update_success": "User updated successfully",
+      "update_error": "Error updating user"
+    },
+    "editModal": {
+      "title": "Edit user data",
+      "phone": "Phone",
+      "role_placeholder": "Select role",
+      "physio_code": "Collegiate Number",
+      "physio_code_placeholder": "Ex: 11024",
+      "btn_save": "Save",
+      "btn_cancel": "Cancel"
+    },
+    "errors": {
+      "too_short": "Name is too short",
+      "phone_format": "Phone must be 9 digits",
+      "role_req": "Role is required",
+      "physio_code_req": "Collegiate code is required",
+      "physio_code_format": "The code must be exactly 5 digits"
+    },
+    "profile": {
+      "title": "User Profile",
+      "user_data": "User details:",
+      "contact_data": "Contact details:",
+      "account_data": "Account details:",
+      "username": "Username",
+      "full_name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "created_at": "Account created",
+      "verified": "Profile Verified",
+      "not_verified": "Profile NOT Verified",
+      "btn_back": "Back",
+      "btn_edit": "Edit Profile"
+    }
+  },
+  "admin": {
+    "appointments_title": "Appointment List",
+    "create_appointment": "Create appointment",
+    "filter": {
+      "title": "Filter requests:",
+      "pending": "Pending",
+      "all": "All"
+    },
+    "table": {
+      "id": "ID",
+      "patient": "Patient",
+      "physio": "Physiotherapist",
+      "staff": "Staff",
+      "state": "Status",
+      "operations": "Operations"
+    },
+    "states": {
+      "approved": "Approved",
+      "pending": "Pending",
+      "rejected": "Rejected"
+    },
+    "tooltips": {
+      "view": "View Request",
+      "delete": "Delete Request"
+    },
+    "messages": {
+      "delete_confirm": "Are you sure you want to delete this session?",
+      "delete_success": "Session deleted successfully",
+      "delete_error": "Error deleting session"
+    },
+    "sessionProfile": {
+      "title": "Session Request",
+      "user_data": "User details:",
+      "applicant": "Applicant",
+      "physio": "Physiotherapist",
+      "session_data": "Session details:",
+      "date": "Date",
+      "type": "Session type",
+      "observations": "Observations:",
+      "pending_msg": "Request pending confirmation",
+      "approved_by": "Request approved by {admin}",
+      "rejected_by": "Request rejected by {admin}",
+      "btn_confirm": "Confirm",
+      "btn_reject": "Reject",
+      "dialogs": {
+        "approve_title": "Do you want to approve this request?",
+        "reject_title": "Do you want to reject this request?",
+        "approve_btn": "Approve request",
+        "reject_btn": "Reject request",
+        "success_approve": "Session successfully approved",
+        "success_reject": "Session successfully rejected"
+      }
+    }
+  },
+  "appointments": {
+    "title": "Request New Appointment:",
+    "patient": "Patient",
+    "search_placeholder": "Type name or last name...",
+    "session_type": "Session type",
+    "types": {
+      "eco": "Economic",
+      "full": "Complete",
+      "eco_desc": "30 minutes. Essential and focused care.",
+      "full_desc": "60 minutes. Comprehensive and adapted treatment."
+    },
+    "date_label": "Appointment date",
+    "date_placeholder": "Select a day",
+    "comment": "Add a comment (optional):",
+    "comment_placeholder": "Any observations, requests, etc.",
+    "empty_state": "Complete the data above to see available times",
+    "confirm_btn": "Confirm Appointment",
+    "errors": {
+      "past_date": "You cannot select a past date",
+      "save_error": "Error scheduling appointment"
+    },
+    "success": "Appointment scheduled successfully."
+  },
+  "patient": {
+    "title": "My scheduled appointments",
+    "request_btn": "Request appointment",
+    "reports_btn": "My reports",
+    "next_appointment": "Next appointment:",
+    "other_appointments": "Other scheduled appointments:",
+    "pending_requests": "Requests pending confirmation:",
+    "empty_state": "You don't have any scheduled appointments yet",
+    "messages": {
+      "cancel_success": "Appointment cancelled successfully",
+      "cancel_error": "Could not cancel the appointment"
+    },
+    "sessionCard": {
+      "physio": "Physiotherapist:",
+      "type": "Appointment type:",
+      "schedule": "Schedule:",
+      "cancel_btn": "Cancel appointment",
+      "dialog": {
+        "title": "Confirm cancellation",
+        "message": "Are you sure you want to cancel this appointment?",
+        "confirm": "Yes, cancel",
+        "back": "Go back",
+        "error_24h": "Cancellations must be made 24 hours in advance"
+      }
+    }
+  },
+  "history": {
+    "title_patient": "History of: {name}",
+    "title_search": "Search patient:",
+    "patient_label": "Patient",
+    "search_placeholder": "Type name or last name...",
+    "empty_state": "No reports have been published yet",
+    "tooltips": {
+      "download": "Download report",
+      "view": "View report"
+    },
+    "error_download": "Could not retrieve the file from the server."
+  },
+  "physio": {
+    "title": "My daily agenda:",
+    "search_patient": "Search Patient",
+    "tooltips": {
+      "view_history": "View history",
+      "write_report": "Write report",
+      "future_session": "The session has not occurred yet"
+    },
+    "agenda_empty": "No appointments scheduled for this day"
+  },
+  "report": {
+    "title": "Physiotherapy Report",
+    "patient_data": "Patient data:",
+    "reason": "Reason for the appointment:",
+    "reason_placeholder": "Describe the reason...",
+    "background": "Personal history:",
+    "background_placeholder": "Related pathologies and injuries...",
+    "other_info": "Other relevant data:",
+    "other_info_placeholder": "Additional relevant information...",
+    "assessment": "Clinical assessment:",
+    "assessment_placeholder": "Assessment tests performed...",
+    "diagnosis": "Diagnosis:",
+    "diagnosis_placeholder": "Patient pathology",
+    "treatment": "Treatment:",
+    "treatment_placeholder": "Applied techniques...",
+    "evolution": "Evolution:",
+    "evolution_placeholder": "Patient's progress...",
+    "written_by": "Report written by:",
+    "generate_btn": "Generate Report",
+    "cancel_btn": "Cancel",
+    "loading": "Loading...",
+    "rules": {
+      "reason_req": "Reason is required",
+      "reason_min": "Must be more descriptive",
+      "diagnosis_req": "Diagnosis is required",
+      "treatment_req": "Treatment is required",
+      "valid_error": "Please fill in the required fields."
+    },
+    "messages": {
+      "success": "Report successfully published in history.",
+      "error": "There was an error saving the report."
+    }
+  },
+  "profile": {
+    "title": "My Profile:",
+    "verified": "Verified Profile",
+    "not_verified": "NOT Verified Profile",
+    "change_pic": "Change profile picture",
+    "labels": {
+      "username": "Username",
+      "email": "Email address",
+      "first_name": "First name",
+      "last_name": "Last name",
+      "phone": "Phone number",
+      "phone_empty": "Not provided",
+      "member_since": "Member since"
+    },
+    "buttons": {
+      "edit": "Edit Data",
+      "change_pass": "Change Password"
+    },
+    "messages": {
+      "img_error": "Please select a valid image",
+      "img_success": "Profile picture updated",
+      "upload_error": "Error uploading image: "
+    }
+  },
+  "password": {
+    "title": "Change password",
+    "current_label": "Current password",
+    "new_label": "New password",
+    "confirm_label": "Repeat new password",
+    "btn_update": "Update",
+    "cancel_btn": "Cancel",
+    "errors": {
+      "current_req": "Enter your current password",
+      "new_req": "New password is required",
+      "confirm_req": "Please repeat the password",
+      "mismatch": "Passwords do not match",
+      "format": "Min. 8 characters, one uppercase, one number and one symbol (@$!%*?&.)",
+      "generic": "Error updating password"
+    },
+    "success": "Password updated successfully"
+  },
+  "verify": {
+    "loading": "Verifying your account...",
+    "success_title": "Account verified!",
+    "success_msg": "Your email has been successfully confirmed. You can now access all features.",
+    "error_title": "Verification error",
+    "error_default": "The link is invalid or has expired.",
+    "error_server": "Error connecting to the server",
+    "btn_home": "Back to home"
+  },
+  "verify_sent": {
+    "title": "Verify your account",
+    "description": "An email has been sent to verify your email address.",
+    "btn_resend": "Resend email",
+    "resend_success": "Verification email resent successfully",
+    "resend_error": "Error resending the email"
+  },
+  "about_author": {
+    "title": "Created by:",
+    "school": "IES Trassierra, Córdoba (Spain)",
+    "degree": "CFGS Web Applications Development"
+  },
+    "error": {
+    "page_not_found": "Page not found",
+    "go_back": "Go back to Home"
+
+  }
+
+
+}

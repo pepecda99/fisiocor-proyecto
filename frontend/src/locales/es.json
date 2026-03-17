@@ -1,0 +1,401 @@
+{
+  "nav": {
+    "inicio": "Inicio",
+    "sobre_nosotros": "Sobre Nosotros",
+    "tratamientos": "Tratamientos",
+    "area_privada": "Área Privada",
+    "consultar_perfil": "Consultar Perfil",
+    "cerrar_sesion": "Cerrar Sesión",
+    "extra": "Extra",
+    "help": "Ayuda",
+    "about_author": "Acerca de..."
+  },
+  "tutorial": {
+    "title": "Guía de uso de FisioCor",
+    "video_error": "Tu navegador no soporta el formato de video.",
+    "btn_back": "Volver al inicio"
+  },
+  "body": {
+    "carousel": {
+      "welcome": "Te damos la bienvenida a FisioCor",
+      "subtitle": "Tu clínica de fisioterapia de confianza",
+      "btn_private": "Área Privada"
+    },
+    "about": {
+      "title": "¿Quiénes somos?",
+      "text": "FisioCor es una clínica de fisioterapia que busca priorizar tu bienestar, incorporando la última tecnología. Somos un grupo joven que vela por tu salud y la de tus seres queridos."
+    },
+      "define": "¿Qué nos define?",
+    "features": {
+      "tech_title": "Última Tecnología",
+      "tech_desc": "Contamos con la mejor maquinaría de vanguardia en el sector",
+      "pro_title": "Profesionalidad",
+      "pro_desc": "Personal altamente cualificado en continua formación para cuidarte",
+      "eff_title": "Eficacia",
+      "eff_desc": "Rapidez en citas y efectividad en tratamientos",
+      "trust_title": "Confianza",
+      "trust_desc": "Queremos cuidar de tu salud y nos importas"
+    },
+    "appointment": {
+      "text_1": "PIDE TU CITA",
+      "text_2": "DESDE NUESTRA ÁREA PRIVADA",
+      "btn_enter": "ENTRAR"
+    },
+    "treatments": {
+      "title": "Descubre nuestros tratamientos:"
+    }
+  },
+  "treatments": {
+    "btn_appointment": "PIDE CITA",
+    "manual": "Terapia Manual",
+    "exercise": "Ejercicio Terapéutico",
+    "electro_puncture": "Electropunción",
+    "magneto": "Magnetoterapia",
+    "electro_therapy": "Electroterapia"
+  },
+  "footer": {
+    "navigation_title": "Navegación",
+    "follow_us": "Síguenos",
+    "address": "C/ Ejemplo, 1, Local 2, 14011, Córdoba",
+    "rights": "Todos los derechos reservados"
+  },
+  "auth": {
+    "login_title": "Iniciar Sesión",
+    "register_title": "Crear Cuenta",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "first_name": "Nombre",
+    "last_name": "Apellidos",
+    "email": "Correo electrónico",
+    "username_placeholder": "Nombre de usuario",
+    "password_placeholder": "********",
+    "repeat_pass": "Repita contraseña",
+    "terms": "He leído y acepto los términos y condiciones",
+    "already_account": "¿Ya tienes cuenta? Inicia sesión",
+    "btn_login": "Entrar",
+    "btn_loading": "Cargando...",
+    "back": "Volver",
+    "create_account": "Crear cuenta",
+    "placeholders": {
+      "first_name": "Juan",
+      "last_name": "Pérez García",
+      "email": "correo@ejemplo.com",
+      "pass_min": "Mín. 6 caracteres",
+      "confirm": "Confirmar contraseña"
+    },
+    "errors": {
+      "user_required": "Por favor, introduce tu usuario",
+      "user_min": "El usuario debe tener al menos 3 caracteres",
+      "pass_required": "La contraseña es obligatoria",
+      "server_error": "Error de credenciales",
+      "name_req": "El nombre es obligatorio",
+      "lastname_req": "Los apellidos son obligatorios",
+      "email_req": "El email es obligatorio",
+      "email_inv": "Email inválido",
+      "user_req": "El usuario es obligatorio",
+      "min_3": "Mínimo 3 caracteres",
+      "min_6": "Mínimo 6 caracteres",
+      "pass_complex": "Debe tener min. 8 caracteres, una mayúscula, un número y un símbolo (@$!%*?&)",
+      "pass_match": "Las contraseñas no coinciden",
+      "pass_repeat": "Por favor, repite la contraseña",
+      "terms_req": "Debes aceptar los términos y condiciones",
+      "reg_error": "Error al registrar"
+    },
+    "messages": {
+      "welcome": "¡Bienvenido de nuevo, {name}!",
+      "reg_success": "¡Registro completado! Por favor, verifica tu email."
+    }
+  },
+  "superAdmin": {
+    "user_list": "Gestión de Usuarios",
+    "table": {
+      "profile": "Perfil",
+      "id": "ID",
+      "name": "Nombre",
+      "lastname": "Apellidos",
+      "username": "Usuario",
+      "email": "E-mail",
+      "role": "Rol",
+      "operations": "Operaciones"
+    },
+    "roles": {
+      "admin": "administrativo",
+      "physio": "fisioterapeuta",
+      "superAdmin": "super-administrador",
+      "patient": "paciente"
+    },
+    "tooltips": {
+      "view": "Ver perfil",
+      "edit": "Editar usuario",
+      "delete": "Eliminar usuario"
+    },
+    "dialogs": {
+      "delete_title": "Atención",
+      "delete_msg": "¿Seguro que deseas eliminar a este usuario? Esta acción no se puede deshacer.",
+      "confirm": "Confirmar eliminación",
+      "cancel": "Cancelar"
+    },
+    "messages": {
+      "delete_success": "Usuario eliminado con éxito",
+      "delete_error": "Hubo un problema al eliminar el usuario",
+      "update_success": "Usuario actualizado con éxito",
+      "update_error": "Error al actualizar el usuario"
+    },
+    "editModal": {
+      "title": "Editar datos de usuario",
+      "phone": "Teléfono",
+      "role_placeholder": "Seleccionar rol",
+      "physio_code": "Número de Colegiado",
+      "physio_code_placeholder": "Ej: 11024",
+      "btn_save": "Guardar",
+      "btn_cancel": "Cancelar"
+    },
+    "errors": {
+      "too_short": "El nombre es demasiado corto",
+      "phone_format": "El teléfono debe tener 9 dígitos",
+      "role_req": "El rol es obligatorio",
+      "physio_code_req": "El código de colegiado es obligatorio",
+      "physio_code_format": "El código debe tener exactamente 5 dígitos"
+    },
+    "profile": {
+      "title": "Perfil de Usuario",
+      "user_data": "Datos de usuario:",
+      "contact_data": "Datos de contacto:",
+      "account_data": "Datos de la cuenta:",
+      "username": "Usuario",
+      "full_name": "Nombre y apellidos",
+      "email": "Mail",
+      "phone": "Teléfono",
+      "created_at": "Cuenta creada",
+      "verified": "Perfil Verificado",
+      "not_verified": "Perfil NO Verificado",
+      "btn_back": "Volver",
+      "btn_edit": "Editar Perfil"
+    }
+  },
+  "admin": {
+    "appointments_title": "Lista de citas",
+    "create_appointment": "Crear cita",
+    "filter": {
+      "title": "Filtrar peticiones:",
+      "pending": "Pendientes",
+      "all": "Todas"
+    },
+    "table": {
+      "id": "ID",
+      "patient": "Paciente",
+      "physio": "Fisioterapeuta",
+      "staff": "Administrativo",
+      "state": "Estado",
+      "operations": "Operaciones"
+    },
+    "states": {
+      "approved": "Aprobada",
+      "pending": "Pendiente",
+      "rejected": "Rechazada"
+    },
+    "tooltips": {
+      "view": "Consultar Petición",
+      "delete": "Eliminar Petición"
+    },
+    "messages": {
+      "delete_confirm": "¿Estás seguro de que quieres borrar esta sesión?",
+      "delete_success": "Sesión eliminada correctamente",
+      "delete_error": "Error al eliminar la sesión"
+    },
+    "sessionProfile": {
+      "title": "Petición de sesión",
+      "user_data": "Datos de usuario:",
+      "applicant": "Solicitante",
+      "physio": "Fisioterapeuta",
+      "session_data": "Datos de sesión:",
+      "date": "Fecha",
+      "type": "Tipo de sesión",
+      "observations": "Observaciones:",
+      "pending_msg": "Petición pendiente de confirmación",
+      "approved_by": "Petición aprobada por {admin}",
+      "rejected_by": "Petición rechazada por {admin}",
+      "btn_confirm": "Confirmar",
+      "btn_reject": "Rechazar",
+      "dialogs": {
+        "approve_title": "¿Desea aprobar esta solicitud?",
+        "reject_title": "¿Desea rechazar esta solicitud?",
+        "approve_btn": "Aprobar solicitud",
+        "reject_btn": "Rechazar solicitud",
+        "success_approve": "Sesión aprobada correctamente",
+        "success_reject": "Sesión rechazada correctamente"
+      }
+    }
+  },
+  "appointments": {
+    "title": "Solicitar Nueva Cita:",
+    "patient": "Paciente",
+    "search_placeholder": "Escribe nombre o apellido...",
+    "session_type": "Tipo de sesión",
+    "types": {
+      "eco": "Económica",
+      "full": "Completa",
+      "eco_desc": "30 minutos. Atención esencial y enfocada.",
+      "full_desc": "60 minutos. Tratamiento integral y adaptado."
+    },
+    "date_label": "Fecha de la cita",
+    "date_placeholder": "Seleccione un día",
+    "comment": "Añadir un comentario (opcional):",
+    "comment_placeholder": "Cualquier observación, petición, etc.",
+    "empty_state": "Complete los datos superiores para ver horarios disponibles",
+    "confirm_btn": "Confirmar Cita",
+    "errors": {
+      "past_date": "No puedes seleccionar una fecha pasada",
+      "save_error": "Error al agendar la cita"
+    },
+    "success": "Cita agendada correctamente."
+  },
+  "patient": {
+    "title": "Mis citas programadas",
+    "request_btn": "Solicitar cita",
+    "reports_btn": "Mis informes",
+    "next_appointment": "Próxima cita:",
+    "other_appointments": "Otras citas programadas:",
+    "pending_requests": "Solicitudes pendientes de confirmar:",
+    "empty_state": "Aún no tienes citas programadas",
+    "messages": {
+      "cancel_success": "Cita cancelada correctamente",
+      "cancel_error": "No se pudo cancelar la cita"
+    },
+    "sessionCard": {
+      "physio": "Fisioterapeuta:",
+      "type": "Tipo de cita:",
+      "schedule": "Horario:",
+      "cancel_btn": "Cancelar cita",
+      "dialog": {
+        "title": "Confirmar cancelación",
+        "message": "¿Estás seguro de que deseas cancelar esta cita?",
+        "confirm": "Sí, cancelar",
+        "back": "Volver",
+        "error_24h": "La cancelación debe ser con 24 horas de antelación"
+      }
+    }
+  },
+  "history": {
+    "title_patient": "Historial de: {name}",
+    "title_search": "Buscar paciente:",
+    "patient_label": "Paciente",
+    "search_placeholder": "Escribe nombre o apellido...",
+    "empty_state": "Aún no se han publicado informes",
+    "tooltips": {
+      "download": "Descargar informe",
+      "view": "Consultar informe"
+    },
+    "error_download": "No se pudo obtener el archivo del servidor."
+  },
+  "physio": {
+    "title": "Mi agenda diaria:",
+    "search_patient": "Buscar Paciente",
+    "tooltips": {
+      "view_history": "Consultar historial",
+      "write_report": "Redactar informe",
+      "future_session": "La sesión todavía no ha ocurrido"
+    },
+    "agenda_empty": "No hay citas programadas para este día"
+  },
+  "report": {
+    "title": "Informe de fisioterapia",
+    "patient_data": "Datos del paciente:",
+    "reason": "Motivo de consulta:",
+    "reason_placeholder": "Describa el motivo...",
+    "background": "Antecedentes personales:",
+    "background_placeholder": "Patologías y lesiones relacionadas...",
+    "other_info": "Otros datos de interés:",
+    "other_info_placeholder": "Información relevante adicional...",
+    "assessment": "Valoración clínica:",
+    "assessment_placeholder": "Pruebas de valoración realizadas...",
+    "diagnosis": "Diagnóstico:",
+    "diagnosis_placeholder": "Patología del paciente",
+    "treatment": "Tratamiento:",
+    "treatment_placeholder": "Técnicas aplicadas...",
+    "evolution": "Evolución:",
+    "evolution_placeholder": "Evolución del paciente...",
+    "written_by": "Informe redactado por:",
+    "generate_btn": "Generar Informe",
+    "cancel_btn": "Cancelar",
+    "loading": "Cargando...",
+    "rules": {
+      "reason_req": "El motivo es obligatorio",
+      "reason_min": "Debe ser más descriptivo",
+      "diagnosis_req": "El diagnóstico es obligatorio",
+      "treatment_req": "El tratamiento es obligatorio",
+      "valid_error": "Por favor, rellena los campos obligatorios."
+    },
+    "messages": {
+      "success": "Informe publicado exitosamente en el historial.",
+      "error": "Hubo un error al guardar el informe."
+    }
+  },
+  "profile": {
+    "title": "Mi Perfil:",
+    "verified": "Perfil Verificado",
+    "not_verified": "Perfil NO Verificado",
+    "change_pic": "Cambiar foto de perfil",
+    "labels": {
+      "username": "Nombre de usuario",
+      "email": "Dirección de correo",
+      "first_name": "Nombre",
+      "last_name": "Apellidos",
+      "phone": "Teléfono",
+      "phone_empty": "Por completar",
+      "member_since": "Miembro desde"
+    },
+    "buttons": {
+      "edit": "Editar Datos",
+      "change_pass": "Cambiar Contraseña"
+    },
+    "messages": {
+      "img_error": "Selecciona una imagen válida",
+      "img_success": "Foto de perfil actualizada",
+      "upload_error": "Error al subir la imagen: "
+    }
+  },
+  "password": {
+    "title": "Cambiar contraseña",
+    "current_label": "Contraseña actual",
+    "new_label": "Nueva contraseña",
+    "confirm_label": "Repita nueva contraseña",
+    "btn_update": "Actualizar",
+    "cancel_btn": "Cancelar",
+    "errors": {
+      "current_req": "Introduce tu contraseña actual",
+      "new_req": "La nueva contraseña es obligatoria",
+      "confirm_req": "Por favor, repita la contraseña",
+      "mismatch": "Las contraseñas no coinciden",
+      "format": "Mín. 8 caracteres, una mayúscula, un número y un símbolo (@$!%*?&.)",
+      "generic": "Error al actualizar la contraseña"
+    },
+    "success": "Contraseña actualizada con éxito"
+  },
+  "verify": {
+    "loading": "Verificando tu cuenta...",
+    "success_title": "¡Cuenta verificada!",
+    "success_msg": "Tu correo ha sido confirmado correctamente. Ya puedes acceder a todas las funciones.",
+    "error_title": "Error de verificación",
+    "error_default": "El enlace no es válido o ha expirado.",
+    "error_server": "Error al conectar con el servidor",
+    "btn_home": "Volver al inicio"
+  },
+  "verify_sent": {
+    "title": "Verifica tu cuenta",
+    "description": "Se ha enviado un email para verificar la dirección de correo electrónico.",
+    "btn_resend": "Volver a enviar",
+    "resend_success": "Correo de verificación reenviado con éxito",
+    "resend_error": "Error al reenviar el correo"
+  },
+  "about_author": {
+    "title": "Realizado por:",
+    "school": "IES Trassierra, Córdoba",
+    "degree": "CFGS Desarrollo de Aplicaciones Web"
+  },
+  "error": {
+    "page_not_found": "Página no encontrada",
+    "go_back": "Volver al inicio"
+
+  }
+}
