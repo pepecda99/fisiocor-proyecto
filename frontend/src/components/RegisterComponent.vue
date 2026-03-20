@@ -74,7 +74,7 @@ const registerForm = reactive({
 
 
 const validatePass = (rule, value, callback) => {
-  const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&.,])[A-Za-z\d@$!%*?&.,s]{8,}$/;
+  const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[$!%*?&.,])[A-Za-z\d$!%*?&.,s]{8,}$/;
   if (value === '') {
     callback(new Error(t('auth.errors.pass_required')));
   } else if (!passwordRegex.test(value)) {

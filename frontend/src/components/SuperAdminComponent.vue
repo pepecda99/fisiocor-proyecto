@@ -9,7 +9,7 @@
                 <el-table class="miTabla" :data="pagedUserList" stripe>
                     <el-table-column :label="$t('superAdmin.table.profile')" header-align="center" align="center">
                         <template #default="scope">
-                            <el-avatar shape="circle" :size="35" :src="scope.row.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${scope.row.image}?t=${Date.now()}` : '/profile-pic/default-icon.png'" />
+                            <el-avatar shape="circle" :size="35" :src="scope.row.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${scope.row.image}?t=${Date.now()}` : 'profile-pic/default-icon.jpg'" />
                         </template>
                     </el-table-column>
 

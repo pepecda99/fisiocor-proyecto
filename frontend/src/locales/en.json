@@ -79,7 +79,7 @@
     "placeholders": {
       "first_name": "John",
       "last_name": "Doe",
-      "email": "email@example.com",
+      "email": "Correct Email",
       "pass_min": "Min. 6 characters",
       "confirm": "Confirm password"
     },
@@ -95,7 +95,7 @@
       "user_req": "Username is required",
       "min_3": "Minimum 3 characters",
       "min_6": "Minimum 6 characters",
-      "pass_complex": "Must have min. 8 characters, one uppercase, one number and one symbol (@$!%*?&)",
+      "pass_complex": "Must have min. 8 characters, one uppercase, one number and one symbol ($!%*?&)",
       "pass_match": "Passwords do not match",
       "pass_repeat": "Please repeat the password",
       "terms_req": "You must accept the terms and conditions",
@@ -367,7 +367,7 @@
       "new_req": "New password is required",
       "confirm_req": "Please repeat the password",
       "mismatch": "Passwords do not match",
-      "format": "Min. 8 characters, one uppercase, one number and one symbol (@$!%*?&.)",
+      "format": "Min. 8 characters, one uppercase, one number and one symbol ($!%*?&.)",
       "generic": "Error updating password"
     },
     "success": "Password updated successfully"

@@ -9,7 +9,7 @@
 
       <div class="data-container">
         <div class="profile-pic">
-          <el-avatar shape="circle" :size="200" src='/images/gitPfp.png' />
+          <el-avatar shape="circle" :size="200" src='images/gitPfp.jpg' />
         </div>
 
         <div class="data">

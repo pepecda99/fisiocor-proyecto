@@ -19,7 +19,7 @@
     <div class="data-container">
       <div class="profile-pic" @click="triggerFileInput" style="cursor: pointer;">
         <el-tooltip :content="$t('profile.change_pic')" placement="top">
-          <el-avatar shape="circle" :size="200" :src="auth.user.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${auth.user.image}?t=${imageTimestamp}` : '/profile-pic/default-icon.png'" />
+          <el-avatar shape="circle" :size="200" :src="auth.user.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${auth.user.image}?t=${imageTimestamp}` : 'profile-pic/default-icon.jpg'" />
         </el-tooltip>
         <input type="file" ref="fileInput" style="display: none" accept="image/*" @change="onFileSelected">
       </div>

@@ -79,7 +79,7 @@
     "placeholders": {
       "first_name": "Juan",
       "last_name": "Pérez García",
-      "email": "correo@ejemplo.com",
+      "email": "Mail Correcto",
       "pass_min": "Mín. 6 caracteres",
       "confirm": "Confirmar contraseña"
     },
@@ -95,7 +95,7 @@
       "user_req": "El usuario es obligatorio",
       "min_3": "Mínimo 3 caracteres",
       "min_6": "Mínimo 6 caracteres",
-      "pass_complex": "Debe tener min. 8 caracteres, una mayúscula, un número y un símbolo (@$!%*?&)",
+      "pass_complex": "Debe tener min. 8 caracteres, una mayúscula, un número y un símbolo ($!%*?&)",
       "pass_match": "Las contraseñas no coinciden",
       "pass_repeat": "Por favor, repite la contraseña",
       "terms_req": "Debes aceptar los términos y condiciones",
@@ -367,7 +367,7 @@
       "new_req": "La nueva contraseña es obligatoria",
       "confirm_req": "Por favor, repita la contraseña",
       "mismatch": "Las contraseñas no coinciden",
-      "format": "Mín. 8 caracteres, una mayúscula, un número y un símbolo (@$!%*?&.)",
+      "format": "Mín. 8 caracteres, una mayúscula, un número y un símbolo ($!%*?&.)",
       "generic": "Error al actualizar la contraseña"
     },
     "success": "Contraseña actualizada con éxito"

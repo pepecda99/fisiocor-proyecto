@@ -11,7 +11,7 @@ const transporter = nodemailer.createTransport({
        pass: process.env.EMAIL_PASS,
     },
     secure: true,
-    port: 465
+    port: 587
 });
 
 export const sendMail = async (to, subject, html) => {
