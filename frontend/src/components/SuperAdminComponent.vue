@@ -9,7 +9,7 @@
                 <el-table class="miTabla" :data="pagedUserList" stripe>
                     <el-table-column :label="$t('superAdmin.table.profile')" header-align="center" align="center">
                         <template #default="scope">
-                            <el-avatar shape="circle" :size="35" :src="scope.row.image ? `http://localhost:3000/uploads/profile-pic/${scope.row.image}?t=${Date.now()}` : '/profile-pic/default-icon.png'" />
+                            <el-avatar shape="circle" :size="35" :src="scope.row.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${scope.row.image}?t=${Date.now()}` : '/profile-pic/default-icon.png'" />
                         </template>
                     </el-table-column>
 
@@ -79,7 +79,7 @@ const selectedUser = ref({});
 
 const getAllUsers = async () => {
     try {
-        const response = await axios.get('http://localhost:3000/users/');
+        const response = await axios.get('https://fisiocor-proyecto.onrender.com/api/users/');
         userList.value = response.data;
     } catch (error) {
         console.error("Error al obtener usuarios:", error);
@@ -98,7 +98,7 @@ const handleDelete = async (id) => {
             }
         );
 
-        await axios.delete(`http://localhost:3000/users/${id}`);
+        await axios.delete(`https://fisiocor-proyecto.onrender.com/api/users/${id}`);
         ElMessage.success(t('superAdmin.messages.delete_success'));
         getAllUsers();
 

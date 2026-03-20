@@ -92,7 +92,7 @@ const resetToInitialState = async () => {
 
   if (props.user && props.user.role === 'physio') {
     try {
-      const { data } = await axios.get(`http://localhost:3000/users/physios/${props.user.id}`);
+      const { data } = await axios.get(`https://fisiocor-proyecto.onrender.com/api/users/physios/${props.user.id}`);
       form.value.physio_code = data.code || '';
     } catch (error) {
       console.error("Error cargando código de fisio", error);
@@ -127,14 +127,14 @@ const handleSave = async (formEl) => {
     if (valid) {
       loading.value = true;
       try {
-        await axios.put(`http://localhost:3000/users/${form.value.id}`, form.value);
+        await axios.put(`https://fisiocor-proyecto.onrender.com/api/users/${form.value.id}`, form.value);
 
         if (form.value.role === 'physio') {
-          await axios.put(`http://localhost:3000/users/physios/${form.value.id}`, {
+          await axios.put(`https://fisiocor-proyecto.onrender.com/api/users/physios/${form.value.id}`, {
             code: form.value.physio_code
           });
         } else if (props.user.role === 'physio' && form.value.role !== 'physio') {
-          await axios.delete(`http://localhost:3000/users/physios/${form.value.id}`);
+          await axios.delete(`https://fisiocor-proyecto.onrender.com/api/users/physios/${form.value.id}`);
         }
 
         ElMessage.success(t('superAdmin.messages.update_success'));

@@ -95,7 +95,7 @@ import { useI18n } from 'vue-i18n';
             }
         );
 
-        await axios.put(`http://localhost:3000/sessions/change-state/${sessionId}`, {
+        await axios.put(`https://fisiocor-proyecto.onrender.com/api/sessions/change-state/${sessionId}`, {
             state: state,
             admin_id: Number(auth.user.id)
         });

@@ -19,7 +19,7 @@
     <div class="data-container">
       <div class="profile-pic" @click="triggerFileInput" style="cursor: pointer;">
         <el-tooltip :content="$t('profile.change_pic')" placement="top">
-          <el-avatar shape="circle" :size="200" :src="auth.user.image ? `http://localhost:3000/uploads/profile-pic/${auth.user.image}?t=${imageTimestamp}` : '/profile-pic/default-icon.png'" />
+          <el-avatar shape="circle" :size="200" :src="auth.user.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${auth.user.image}?t=${imageTimestamp}` : '/profile-pic/default-icon.png'" />
         </el-tooltip>
         <input type="file" ref="fileInput" style="display: none" accept="image/*" @change="onFileSelected">
       </div>
@@ -103,7 +103,7 @@ const onFileSelected = async (event) => {
 
   try {
     const response = await axios.post(
-      `http://localhost:3000/users/upload-avatar/${auth.user.id}`,
+      `https://fisiocor-proyecto.onrender.com/api/users/upload-avatar/${auth.user.id}`,
       formData,
       { headers: { 'Content-Type': 'multipart/form-data' } }
     );
@@ -122,7 +122,7 @@ const refreshData = async (updatedData) => {
   }
 
   try {
-    const response = await axios.get(`http://localhost:3000/users/${auth.user.id}`);
+    const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/users/${auth.user.id}`);
     const serverUser = Array.isArray(response.data) ? response.data[0] : response.data;
     auth.updateUserData(serverUser);
     imageTimestamp.value = Date.now();

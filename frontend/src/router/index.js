@@ -13,7 +13,7 @@ import NotFound from '@/components/NotFound.vue'
 import SobreNosotros from '@/components/SobreNosotros.vue'
 
 const router = createRouter({
-    history: createWebHistory(),
+    history: createWebHistory('/alumnado/curso2425/DAW/daw2425a04/'),
     routes: [
         {
             path: '/',

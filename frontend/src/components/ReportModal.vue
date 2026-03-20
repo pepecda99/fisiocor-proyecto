@@ -131,7 +131,7 @@ const submitForm = async (formEl) => {
 const downloadPdf = async () => {
     exporting.value = true;
     try {
-        await axios.post('http://localhost:3000/reports/generate-pdf', {
+        await axios.post('https://fisiocor-proyecto.onrender.com/api/reports/generate-pdf', {
             patientName: props.patientName,
             patient_id: props.patientId,
             session_id: props.sessionId,
@@ -154,10 +154,10 @@ const downloadPdf = async () => {
 
 onMounted(async () => {
     try {
-        const responsePhysio = await axios.get(`http://localhost:3000/users/physios/${auth.user.id}`);
+        const responsePhysio = await axios.get(`https://fisiocor-proyecto.onrender.com/api/users/physios/${auth.user.id}`);
         physioCode.value = responsePhysio.data.code || '';
         if (props.patientId) {
-            const response = await axios.get(`http://localhost:3000/reports/antecedentes/${props.patientId}`);
+            const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/reports/antecedentes/${props.patientId}`);
             reportForm.value.antecedentes = response.data.antecedentes || '';
         }
     } catch (e) {

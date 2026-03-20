@@ -8,7 +8,7 @@
         </div>
         <div class="header">
             <div class="logo-wrapper">
-                <el-image class="main-logo " ref="logoImage" src="/images/logo.svg"/>
+                <el-image class="main-logo " ref="logoImage" src="./images/logo.svg"/>
                 <h1 id="logo">FisioCor</h1>
             </div>
             <div class="burger-menu">
@@ -39,14 +39,14 @@
                         <div class="language-toggle" @click="toggleLanguage" :title="$i18n.locale === 'es' ? 'Switch to English' : 'Cambiar a Español'">
                             <div class="toggle-track">
                                 <span class="flag-placeholder es">
-                                    <el-avatar :size="20" src="/images/flags/spain.svg" />
+                                    <el-avatar :size="20" src="./images/flags/spain.svg" />
                                 </span>
                                 <span class="flag-placeholder en">
-                                    <el-avatar :size="20" src="/images/flags/uk.svg" />
+                                    <el-avatar :size="20" src="./images/flags/uk.svg" />
                                 </span>
 
                                 <div class="toggle-handle" :class="{ 'is-en': $i18n.locale === 'en' }">
-                                    <el-avatar :size="24" :src="$i18n.locale === 'es' ? '/images/flags/spain.svg' : '/images/flags/uk.svg'" />
+                                    <el-avatar :size="24" :src="$i18n.locale === 'es' ? './images/flags/spain.svg' : './images/flags/uk.svg'" />
                                 </div>
                             </div>
                         </div>
@@ -54,7 +54,7 @@
                     </li>
                     <li v-else class="user-menu-container">
                         <button @click="toggleUserMenu" class="user-name-btn">
-                            <el-avatar shape="circle" :size="40" :src="auth.user.image ? `http://localhost:3000/uploads/profile-pic/${auth.user.image}?t=${Date.now()}` : '/profile-pic/default-icon.png'" /> 
+                            <el-avatar shape="circle" :size="40" :src="auth.user.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${auth.user.image}?t=${Date.now()}` : '/profile-pic/default-icon.png'" /> 
                             <i class="fa-solid fa-caret-down"></i>
                         </button>
                         <ul v-if="userMenuOpen" class="user-dropdown">

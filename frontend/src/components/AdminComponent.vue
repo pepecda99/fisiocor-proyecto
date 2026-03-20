@@ -79,7 +79,7 @@ const pageSize = ref(10);
 
 const getAllSessions = async () => {
     try {
-        const response = await axios.get('http://localhost:3000/sessions/');
+        const response = await axios.get('https://fisiocor-proyecto.onrender.com/api/sessions/');
         sessionList.value = response.data;
     } catch (error) {
         console.error("Error al obtener las sesiones", error.message);
@@ -112,7 +112,7 @@ const handleDelete = async (id) => {
             }
         );
 
-        await axios.delete(`http://localhost:3000/sessions/${id}`);
+        await axios.delete(`https://fisiocor-proyecto.onrender.com/api/sessions/${id}`);
         ElMessage.success(t('admin.messages.delete_success'));
         getAllSessions();
     } catch (error) {

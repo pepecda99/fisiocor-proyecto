@@ -69,7 +69,7 @@ const handleLogin = async (formEl) => {
       serverError.value = null;
 
       try {
-        const response = await axios.post('http://localhost:3000/login', loginForm);
+        const response = await axios.post('https://fisiocor-proyecto.onrender.com/api/login', loginForm);
         auth.login(response.data.user, response.data.token);
 
         ElMessage.success(t('auth.messages.welcome', { name: response.data.user.username }));

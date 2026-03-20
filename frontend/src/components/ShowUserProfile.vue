@@ -8,7 +8,7 @@
                     <p><span class="bold"><i class="fa-solid fa-user"></i> {{ $t('superAdmin.profile.full_name') }}: </span>{{ user.first_name + " " + user.last_name }}</p>
                 </div>
                 <div class="block avatar">
-                    <el-avatar shape="circle" :size="100" :src="user.image ? `http://localhost:3000/uploads/profile-pic/${user.image}` : '/profile-pic/default-icon.png'" />
+                    <el-avatar shape="circle" :size="100" :src="user.image ? `https://fisiocor-proyecto.onrender.com/api/uploads/profile-pic/${user.image}` : '/profile-pic/default-icon.png'" />
                 </div>
             </div>
             <el-divider/>

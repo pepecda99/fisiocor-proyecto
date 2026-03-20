@@ -52,7 +52,7 @@
 
     const getSession = async (id) =>{
         try {
-            const response = await axios.get(`http://localhost:3000/sessions/${id}`);
+            const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/sessions/${id}`);
             session.value = response.data;
             start_date.value = session.value.start_date
             console.log(response.data)
@@ -103,7 +103,7 @@
                     type: isApproving ? 'success' : 'error',
                 }
             );
-            await axios.put(`http://localhost:3000/sessions/change-state/${id}`, { state: state })
+            await axios.put(`https://fisiocor-proyecto.onrender.com/api/sessions/change-state/${id}`, { state: state })
             isApproving ? ElMessage.success('Sesion aprobada correctamente') : ElMessage.success('Sesion rechazada correctamente')
             getSession(id)
         }catch (error){

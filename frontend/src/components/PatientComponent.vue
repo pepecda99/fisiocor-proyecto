@@ -110,7 +110,7 @@ const patient_id = auth.user.id;
 
 const loadSessionsByUser = async (id) => {
     try {
-        const response = await axios.get(`http://localhost:3000/sessions/getByUser/${id}`);
+        const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/sessions/getByUser/${id}`);
         sessionList.value = response.data;
     } catch (error) {
         console.error("Error al cargar las sesiones: ", error);
@@ -123,7 +123,7 @@ const filterByState = (sessionArray, state) => {
 
 const cancelSession = async (id) => {
     try {
-        await axios.put(`http://localhost:3000/sessions/cancel-session/${id}`);
+        await axios.put(`https://fisiocor-proyecto.onrender.com/api/sessions/cancel-session/${id}`);
         ElMessage.success(t('patient.messages.cancel_success'));
         loadSessionsByUser(userId);
     } catch (error) {

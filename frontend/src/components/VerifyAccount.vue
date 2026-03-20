@@ -44,7 +44,7 @@ onMounted(async () => {
   const userId = route.params.id;
 
   try {
-    await axios.put(`http://localhost:3000/verify/${userId}`);
+    await axios.put(`https://fisiocor-proyecto.onrender.com/api/verify/${userId}`);
 
 
     auth.confirmVerification();

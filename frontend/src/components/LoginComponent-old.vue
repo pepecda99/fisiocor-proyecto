@@ -52,7 +52,7 @@ const handleLogin = async () => {
       return;
   }
   try {
-    const response = await axios.post('http://localhost:3000/login', form)
+    const response = await axios.post('https://fisiocor-proyecto.onrender.com/api/login', form)
 
     auth.login(response.data.user, response.data.token)
     router.push('/home')

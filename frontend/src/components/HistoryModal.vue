@@ -71,7 +71,7 @@ const selectedPatientId = ref(null);
 const getReportsByPatient = async (id = props.patientId) => {
     if (!id) return;
     try {
-        const result = await axios.get(`http://localhost:3000/reports/${id}`);
+        const result = await axios.get(`https://fisiocor-proyecto.onrender.com/api/reports/${id}`);
         reportList.value = result.data;
     } catch (error) {
         console.error(error.message);
@@ -94,7 +94,7 @@ const searchPatients = async (texto) => {
     if (texto.length >= 2) {
         loadingPatients.value = true;
         try {
-            const response = await axios.get(`http://localhost:3000/users/search`, { params: { texto } });
+            const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/users/search`, { params: { texto } });
             patients.value = response.data;
         } catch (error) {
             console.error("Error buscando pacientes:", error);
@@ -108,7 +108,7 @@ const searchPatients = async (texto) => {
 
 const handleReportAction = async (report, type) => {
     try {
-        const response = await axios.get(`http://localhost:3000/reports/download/${report.id}`, {
+        const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/reports/download/${report.id}`, {
             responseType: 'blob'
         });
 

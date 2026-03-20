@@ -98,7 +98,7 @@ const handleSave = async (formEl) => {
     if (valid) {
       loading.value = true;
       try {
-        await axios.put(`http://localhost:3000/users/update-password/${props.userId}`, {
+        await axios.put(`https://fisiocor-proyecto.onrender.com/api/users/update-password/${props.userId}`, {
           currentPassword: form.currentPassword,
           newPassword: form.newPassword
         });

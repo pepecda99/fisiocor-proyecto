@@ -36,7 +36,7 @@ onMounted(async () => {
 
   try {
     console.log(auth.user);
-    await axios.get(`http://localhost:3000/verify-mail/${userId}`);
+    await axios.get(`https://fisiocor-proyecto.onrender.com/api/verify-mail/${userId}`);
   } catch (error) {
     errorMessage.value = error.response?.data?.message || t('verify.error_server');
     console.error("Error inicial de envío:", error.message);
@@ -49,7 +49,7 @@ const sendMail = async () => {
   const userId = route.params.id;
   resending.value = true;
   try {
-    await axios.get(`http://localhost:3000/verify-mail/${userId}`);
+    await axios.get(`https://fisiocor-proyecto.onrender.com/api/verify-mail/${userId}`);
     ElMessage.success(t('verify_sent.resend_success'));
   } catch (error) {
     ElMessage.error(t('verify_sent.resend_error'));

@@ -130,7 +130,7 @@ const handleRegister = async (formEl) => {
       loading.value = true;
       serverError.value = null;
       try {
-        const response = await axios.post('http://localhost:3000/register', registerForm);
+        const response = await axios.post('https://fisiocor-proyecto.onrender.com/api/register', registerForm);
         auth.login(response.data.user, response.data.token);
         ElMessage.success(t('auth.messages.reg_success'));
         router.push('/home');

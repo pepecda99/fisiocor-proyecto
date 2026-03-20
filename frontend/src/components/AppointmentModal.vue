@@ -140,7 +140,7 @@ const searchPatients = async (texto) => {
     if (texto.length >= 2) {
         loadingPatients.value = true;
         try {
-            const response = await axios.get(`http://localhost:3000/users/search`, { params: { texto } });
+            const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/users/search`, { params: { texto } });
             patients.value = response.data;
         } catch (error) {
             console.error("Error buscando pacientes:", error);
@@ -159,7 +159,7 @@ const getPhysioFullName = (id) => {
 
 const getPhysios = async () =>{
   try {
-    const response = await axios.get(`http://localhost:3000/users/physio`);
+    const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/users/physio`);
     physioName.value = response.data
   } catch (error){
     console.log('error al cargar los fisios', error.message)
@@ -198,7 +198,7 @@ const fetchAvailability = async () => {
     try {
         const d = new Date(sessionDate.value);
         const dateStr = `${d.getFullYear()}-${(d.getMonth() + 1).toString().padStart(2, '0')}-${d.getDate().toString().padStart(2, '0')}`;
-        const response = await axios.get('http://localhost:3000/sessions/availability', {
+        const response = await axios.get('https://fisiocor-proyecto.onrender.com/api/sessions/availability', {
             params: { date: dateStr, duration: duration.value }
         });
         physiosAvailability.value = response.data;
@@ -253,7 +253,7 @@ const handleSave = async () => {
     };
 
     try {
-        await axios.post('http://localhost:3000/sessions', payload);
+        await axios.post('https://fisiocor-proyecto.onrender.com/api/sessions', payload);
         ElMessage.success(t('appointments.success'));
         emit('saved');
         emit('update:visible', false);

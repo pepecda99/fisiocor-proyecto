@@ -89,7 +89,7 @@ const handleRegister = async () => {
   // ... resto del código axios
 
   try {
-    const response = await axios.post('http://localhost:3000/register', form)
+    const response = await axios.post('https://fisiocor-proyecto.onrender.com/api/register', form)
 
     auth.login(response.data.user, response.data.token);
     alert("¡Cuenta creada con éxito!");

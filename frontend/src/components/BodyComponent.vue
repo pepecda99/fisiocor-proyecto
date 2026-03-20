@@ -57,7 +57,7 @@
                     <p>{{ $t('body.about.text') }}</p>
                 </div>
                 <div class="section-2-image">
-                    <el-image fit="cover"  class="clinic-image" ref="imageClinic" src="/images/clinic.jpg"/>
+                    <el-image fit="cover"  class="clinic-image" ref="imageClinic" src="./images/clinic.jpg"/>
                 </div>
             </div>
         </div>

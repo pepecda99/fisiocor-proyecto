@@ -117,7 +117,7 @@ const getAgenda = async () => {
     try {
 
         const dateStr = sessionDate.value.toLocaleDateString('en-CA');
-        const response = await axios.get(`http://localhost:3000/sessions/getAgenda/${physioId}`, { params: { date: dateStr } });
+        const response = await axios.get(`https://fisiocor-proyecto.onrender.com/api/sessions/getAgenda/${physioId}`, { params: { date: dateStr } });
         sessionList.value = response.data;
     } catch (error) {
         console.error("Error agenda:", error);
